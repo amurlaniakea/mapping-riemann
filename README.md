@@ -67,4 +67,4 @@ Sordo Martínez, Pedro (2026). *Mapping Riemann*. https://github.com/amurlaniake
 AGPL-3.0-or-later ([LICENSE](LICENSE)).
 
 ---
-© 2026 Pedro Sordo Martínez. [MagoPredator SPAIN](https://dev.to/magopredator)
+© 2026 Pedro Sordo Martínez · [amurlaniakea@gmail.com](mailto:amurlaniakea@gmail.com) · [MagoPredator SPAIN](https://dev.to/magopredator)
