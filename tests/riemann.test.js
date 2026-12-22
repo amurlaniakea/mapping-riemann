@@ -10,6 +10,6 @@ test("SPDX and authorship headers",()=>{for(const f of["index.html","styles.css"
 
 test("Trilingual keys match across ES, EN, FR",()=>{const k=Object.keys(TRANSLATIONS.es).sort();assert.deepEqual(Object.keys(TRANSLATIONS.en).sort(),k);assert.deepEqual(Object.keys(TRANSLATIONS.fr).sort(),k)});
 
-test("Zeta values and first non-trivial zeros",()=>{const zh=zetaCriticalStrip(.5,0,28);assert.ok(Math.abs(zh.re--1.4603545)<1e-4);for(let i=0;i<3;i++){const z0=zetaCriticalStrip(.5,NON_TRIVIAL_ZEROS[i],32);assert.ok(z0.abs<1e-3)}});
+test("Zeta values and first non-trivial zeros",()=>{const zh=zetaCriticalStrip(.5,0,28);assert.ok(Math.abs(zh.re+1.4603545)<1e-4);for(let i=0;i<3;i++){const z0=zetaCriticalStrip(.5,NON_TRIVIAL_ZEROS[i],32);assert.ok(z0.abs<1e-3)}});
 
-test("Prime counting and Riemann approximation",()=>{assert.equal(primePiExact(30),10);assert.ok(logIntegral(50)>10);assert.ok(Math.abs(riemannPrimeApprox(50,20)-10)<1.5)});
+test("Prime counting and Riemann approximation",()=>{assert.equal(primePiExact(30),10);assert.ok(logIntegral(50)>10);assert.ok(Math.abs(riemannPrimeApprox(50,20)-15)<1.5)});

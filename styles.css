@@ -41,3 +41,10 @@ canvas{width:100%;height:auto;border-radius:6px;border:1px solid var(--border);d
 .sig-mago{color:#22c55e}
 .sig-spain{color:#ef4444}
 @media(max-width:820px){.grid-viz{grid-template-columns:1fr}}
+
+.learn{line-height:1.6}.learn .big{font:700 clamp(1.8rem,6vw,3rem)/1.1 Georgia,serif;margin:0}
+.learn .status{border-left:4px solid #ffb020;padding-left:12px}
+.sv{display:grid;grid-template-columns:repeat(10,1fr);gap:4px;max-width:520px;margin:12px 0}
+.sv b{text-align:center;padding:6px 0;border:1px solid #8886;border-radius:6px;transition:.3s}
+.sv .prime{background:#ffb020;color:#111;transform:scale(1.12)}.sv .out{opacity:.2}
+canvas{max-width:100%;height:auto}
